@@ -1,0 +1,105 @@
+# LinkedIn page — Nacre Labs (final draft v2)
+
+Brand chosen 2026-11-28: **Nacre**. The page runs as an unregistered brand; work is invoiced in the owner's own name. `[email]` is a placeholder until the dedicated address exists.
+
+## Page fields
+
+| Field | Value |
+|---|---|
+| Page name | Nacre Labs |
+| Public URL | linkedin.com/company/nacre-labs (take `nacrelabs` if that is free instead) |
+| Industry | Embedded Software Products |
+| Company size | 0–1 employees |
+| Company type | Self-employed |
+| Call-to-action button | Contact us → `mailto:[email]` |
+| Website | leave empty until a domain exists |
+
+"Nacre Labs" is used as the page name because the single word "Nacre" is likely to collide with other pages. In text and on the logo the brand is simply "Nacre".
+
+## Tagline (max 120 characters)
+
+> Protecting what's inside. Firmware, HSM integration and post-quantum cryptography.
+
+## About (max 2,000 characters)
+
+> Nacre is the material an oyster builds, layer by layer, around what it needs to protect. Each layer is thin; together they are among the toughest structures in nature.
+>
+> Nacre Labs does the same work for electronic products. It is an independent engineering practice covering two ends of a secure device: the firmware that runs on it and the cryptography that guards it.
+>
+> **Firmware development**
+> • Drivers and protocol stacks for microcontrollers: SPI, I2C, UART, USB, CAN
+> • Bluetooth Low Energy
+> • Bootloaders and firmware update
+> • RTOS and bare-metal designs
+> • Low-power optimisation and field debugging
+>
+> **HSM integration**
+> • PKCS#11 integration and troubleshooting
+> • Microsoft CNG key storage providers (KSP)
+> • OpenSSL and Java JCA/JCE integration
+> • Key management and signing workflows
+>
+> **Post-quantum cryptography**
+> • Inventory of where cryptography is used
+> • Integration of the NIST standards ML-KEM, ML-DSA and SLH-DSA
+> • Hybrid schemes for a staged migration
+> • Performance and memory checks on constrained devices
+>
+> **How it works**
+> Engagements are fixed-scope and part-time, with a written definition of what will be delivered. You receive source code, documentation and a handover session, and you own the result.
+>
+> This page publishes a technical article every week on these topics, based on public standards and open-source tools.
+>
+> Enquiries: [email]
+
+## Specialties (LinkedIn allows up to 20)
+
+Embedded Firmware, Microcontrollers, SPI, UART, USB, I2C, Bluetooth Low Energy, RTOS, Bootloaders, Device Drivers, Hardware Security Modules, PKCS#11, Microsoft CNG, Key Storage Provider, OpenSSL, Java JCA/JCE, Post-Quantum Cryptography, ML-KEM, ML-DSA, Cryptographic Integration
+
+## First post (pin it)
+
+> Nacre is what an oyster builds around the thing it most needs to protect: thin layers, one on another, until the result is far stronger than any of them.
+>
+> That is the idea behind Nacre Labs. Protecting what's inside.
+>
+> Three kinds of work:
+> 1. Microcontroller firmware: drivers, USB, BLE, bootloaders.
+> 2. HSM integration through PKCS#11, Microsoft CNG, OpenSSL and Java.
+> 3. Post-quantum cryptography: planning the migration and integrating ML-KEM and ML-DSA.
+>
+> Every week this page will publish one practical article on these topics. The first is on choosing between SPI, I2C and UART.
+>
+> Enquiries: [email]
+
+## Visual identity
+
+- **Logo (300 × 300 px):** concentric curved layers, like a shell in cross-section, with a small solid dot at the centre. One colour, so it works at small sizes.
+- **Colours:** deep ink blue as the base; a soft pearl gradient (pale pink to pale green to pale blue) as the accent.
+- **Cover (1128 × 191 px):** the word "Nacre" on the left, "Protecting what's inside." beneath it, layered arcs fading out to the right.
+- **Avoid:** padlocks, shields and circuit-board patterns.
+
+## Keeping the page separate from the personal profile
+
+- Do not add the brand under "Experience" on the personal profile. That is the only thing that lists a person publicly as part of a page; admins are not shown.
+- Post, comment and reply "as the page". Check the identity selector before each action.
+- Do not like, share or comment on the page's posts from the personal profile.
+- Use the dedicated email address for all page contact details.
+- Create and manage the page from a personal device and personal network only.
+
+Limits: LinkedIn requires a real personal account to create a page, so LinkedIn itself knows who the admin is, and clients will need a name once they enquire. Separation lowers visibility; it does not make the work anonymous.
+
+## Setup steps
+
+1. Create the dedicated email address.
+2. LinkedIn → "For Business" → "Create a Company Page" → "Company".
+3. Fill the fields above; paste tagline and About.
+4. Upload logo and cover.
+5. Add specialties.
+6. Publish, then post and pin the first post.
+7. Publish article 1 the same week.
+
+## Checks still open
+
+- Trademark search for "Nacre" in software and engineering services: IP India, USPTO, EUIPO.
+- Domain: `nacrelabs.com`, `nacre.dev`, `nacrelabs.in`.
+- LinkedIn search for existing pages named "Nacre Labs".
